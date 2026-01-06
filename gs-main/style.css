@@ -1,0 +1,116 @@
+ .card2 {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1vw;
+            padding: 20px;
+            background-image: url('ima/mdl2.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+
+        .brnd {
+            display: inline-block;
+            height: 120px;
+            width: 130px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .brnd:hover {
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            .brnd {
+                height: 100px;
+                width: 110px;
+            }
+
+            .news {}
+        }
+
+        @media (max-width: 480px) {
+            .brnd {
+                height: 80px;
+                width: 90px;
+            }
+        }
+         .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card img {
+       display: flex;
+      border-radius: 10px;
+      margin: 10px;
+      width: 93%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    .card-body {
+      padding: 15px;
+      text-align: center;
+    }
+
+    .card-title {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 8px 16px;
+      margin: 5px;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      transition: 0.3s ease-in-out;
+    }
+
+    .btn-outline-success {
+      border: 2px solid green;
+      color: green;
+    }
+
+    .btn-outline-success:hover {
+      background-color: green;
+      color: white;
+    }
+
+    .btn-outline-warning {
+      border: 2px solid orange;
+      color: orange;
+    }
+
+    .btn-outline-warning:hover {
+      background-color: orange;
+      color: white;
+    }
+
+    @media (max-width: 600px) {
+      .card-title {
+        font-size: 1rem;
+      }
+
+      .btn {
+        font-size: 0.8rem;
+        padding: 6px 12px;
+      }
+    }

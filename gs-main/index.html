@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GameServed-Gaming</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body style=" background-image: url(ima/bg.jpg); background-size: cover;">
+
+    <!----------------------- Navbar -------------------------------->
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary"
+        style="background-image: url('ima/lh.jpg'); background-size: cover; border: solid white;">
+        <div class="container-fluid">
+            <a href="#" target="_blank"
+                style="display: inline-block; background-image: url('ima/logo.jpg');  margin-left: 10vw; margin-right: 1vw; width: 55px; height: 55px; background-size: cover; border-radius: 25px;">
+            </a>
+            <a class="navbar-brand" href="#" style=" color: aliceblue;">Game Served</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#" style=" color: aliceblue; ">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" style=" color: aliceblue; ">Link</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false" style=" color: aliceblue; ">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true" style=" color: aliceblue">Disabled</a>
+                    </li>
+                </ul>
+                <div>
+                    <a href="https://store.steampowered.com/" target="_blank"
+                        style="display: inline-block; background-image: url('ima/st.jfif'); width: 45px; height: 45px; background-size: cover; border-radius: 25px; border: solid white;">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="https://discord.com/" target="_blank"
+                        style="display: inline-block; background-image: url('ima/dis.jpg'); width: 45px; height: 45px;margin: 0px 20px; background-size: cover; border-radius: 25px; border: solid white;">
+                    </a>
+                </div>
+
+                <div>
+                    <a href="https://www.twitch.tv/" target="_blank"
+                        style="display: inline-block; background-image: url('ima/twi.png'); width: 45px; height: 45px; background-size: cover; border-radius: 25px; border: solid white; margin-right: 20px; ">
+                    </a>
+                </div>
+                <div>
+                    <a href="#" onclick="logout()" id="logout-btn" class="news"
+                        style="display: inline-block; background-image: url('ima/logout.jpg'); width: 100px; min-height: 32px; background-size: cover; border-radius: 20px; padding: 2px; margin-right: 10vw;">
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <main style="margin: 0% 10%; background-image: url(ima/b2.jpg); background-size: cover;">
+        <div class="card text-center">
+
+            <!------------------------------ News Section--------------------------------------------->
+
+            <div class="cardm" style="background-image: url(ima/mdl.jpg); background-size: cover;">
+                <h5 class="card-title"
+                    style="color: white; text-transform: capitalize; font-family: Georgia, 'Times New Roman', Times, serif;">
+                    Connect with news</h5>
+                <p class="card-text"></p>
+                <p class="d-inline-flex gap-1">
+                    <a href="https://www.gamespot.com/" target="_blank" class="news"
+                        style="display: inline-block; background-image: url('ima/gs.png'); width: 150px; min-height: 50px; background-size: cover; border-radius: 5px; padding: 2px;">
+                    </a>
+                    <a href="https://in.ign.com/" target="_blank" class="news"
+                        style="display: inline-block; background-image: url('ima/ign.jpg'); width: 150px; min-height: 50px; background-size: cover; border-radius: 5px; padding: 2px; border: solid white; margin: 0vw 3vw;">
+                    </a>
+                    <a href="https://www.polygon.com/" target="_blank" class="news"
+                        style="display: inline-block; background-image: url('ima/pol.jfif'); width: 150px; min-height: 50px; background-size: cover; border-radius: 5px; border: solid white;">
+                    </a>
+
+                </p>
+
+            </div>
+        </div>
+
+        <!----------------------- Game Advertisement  Slide ----------------------->
+
+        <div id="carouselExampleCaptions" class="carousel slide carousel-fade" data-bs-ride="carousel"
+            data-bs-interval="2000">
+            <div class="carousel-indicators">
+
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"
+                    aria-label="Slide 4"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4"
+                    aria-label="Slide 5"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="5"
+                    aria-label="Slide 6"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="6"
+                    aria-label="Slide 7"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="7"
+                    aria-label="Slide 8"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="8"
+                    aria-label="Slide 9"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="9"
+                    aria-label="Slide 10"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="10"
+                    aria-label="Slide 11"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="11"
+                    aria-label="Slide 12"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="ima/t8.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="ima/sf5.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="ima/kof.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="ima/gta.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="ima/pubg.jpeg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="ima/inj2.png" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="ima/acs.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="ima/re.png" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="ima/cs.png" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="ima/nfs.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <!-------------------------- Game Brand Section ---------------------->
+
+        <div class="card2" style="background-image: url(ima/mdl2.jpg);">
+
+            <a href="https://www.bandainamcoindia.com/" target="_blank" class="brnd"
+                style="display: inline-block; background-image: url('ima/ban.jfif'); height: 120px; width: 130px; background-size: cover; border-radius: 15px; margin-right: 1vw; padding: 2px;">
+            </a>
+            <a href="https://www.snk-corp.co.jp/us/" target="_blank" class="brnd"
+                style="display: inline-block; background-image: url('ima/snk.png'); height: 120px; width: 130px; background-size: cover; border-radius: 15px; padding: 2px; margin-right: 20px;">
+            </a>
+            <a href="https://www.activision.com/" target="_blank" class="brnd"
+                style="display: inline-block; background-image: url('ima/act.png'); height: 120px; width: 130px; background-size: cover; border-radius: 15px; margin-right: 20px;">
+            </a>
+            <a href="https://www.ea.com/sports" target="_blank" class="brnd"
+                style="display: inline-block; background-image: url('ima/ea.jpg'); height: 120px; width: 130px; background-size: cover; border-radius: 15px; margin-right: 20px; ">
+            </a>
+            <a href="https://www.ubisoft.com/en-us" target="_blank" class="brnd"
+                style="display: inline-block; background-image: url('ima/ubi.jpg'); height: 120px; width: 130px; background-size: cover; border-radius: 15px; margin-right: 20px;">
+            </a>
+            <a href="https://krafton.in/" target="_blank" class="brnd"
+                style="display: inline-block; background-image: url('ima/krf.jpg'); height: 120px; width: 130px; background-size: cover; margin-right: 20px; border-radius: 15px;">
+            </a>
+            <a href="https://www.capcom-games.com/en-asia/" target="_blank" class="brnd"
+                style="display: inline-block; background-image: url('ima/cap.jpg'); height: 120px; width: 130px; background-size: cover; margin-right: 20px; border-radius: 15px; ">
+            </a>
+            <a href="https://www.nintendo.com/us/?srsltid=AfmBOoq2U0bNvKCwVtjk849r3wqQvLysWO4cBzZivxMhhm-5ljKhxmc8"
+                target="_blank" class="brnd"
+                style="display: inline-block; background-image: url('ima/nin.png'); height: 120px; width: 130px; background-size: cover; border-radius: 15px;">
+            </a>
+
+
+        </div>
+        <!-------------- Game Section or Card Section -------------->
+
+        <div class="container">
+            <!-- Card 1 -->
+            <div class="card">
+                <img src="ima/sf40.jpg" alt="Street Fighter">
+                <div class="card-body">
+                    <h5 class="card-title">Street Fighter &copy;</h5>
+                    <a href="https://www.streetfighter.com/6" target="_blank" class="btn btn-outline-success">Buy And
+                        Play</a>
+                    <a href="https://game.capcom.com/sfv/benchmark/us/" target="_blank"
+                        class="btn btn-outline-warning">Requirement</a>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <img src="ima/ac40.jpg" alt="Assassin's Creed">
+                <div class="card-body">
+                    <h5 class="card-title">Assassin's Creed &copy;</h5>
+                    <a href="https://www.ubisoft.com/en-gb/game/assassins-creed/games" target="_blank"
+                        class="btn btn-outline-success">Buy And Play</a>
+                    <a href="https://www.ubisoft.com/en-us/help/assassins-creed-origins/connectivity-and-performance/article/system-requirements-for-assassins-creed-origins/000064383"
+                        target="_blank" class="btn btn-outline-warning">Requirement</a>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card">
+                <img src="ima/nfs40.jpg" alt="Need For Speed">
+                <div class="card-body">
+                    <h5 class="card-title">Need For Speed &copy;</h5>
+                    <a href="https://www.ea.com/games/need-for-speed" target="_blank"
+                        class="btn btn-outline-success">Buy And
+                        Play</a>
+                    <a href="https://www.nvidia.com/en-us/geforce/news/gfecnt/need-for-speed-payback-pc-system-requirements-4k-60-fps-gameplay-video/"
+                        target="_blank" class="btn btn-outline-warning">Requirement</a>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card">
+                <img src="ima/pub.jpg" alt="PUBG">
+                <div class="card-body">
+                    <h5 class="card-title">PUB-G &copy;</h5>
+                    <a href="https://pubg.com/en/events/g-dragonxpubg" target="_blank"
+                        class="btn btn-outline-success">Buy And
+                        Play</a>
+                    <a href="https://support.pubg.com/hc/en-us/articles/115002108373-What-are-the-minimum-and-recommended-requirements-to-play-PUBG"
+                        target="_blank" class="btn btn-outline-warning">Requirement</a>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="card">
+                <img src="ima/mk1140.jpg" alt="Mortal Kombat">
+                <div class="card-body">
+                    <h5 class="card-title">Mortal Kombat &copy;</h5>
+                    <a href="https://www.mortalkombat.com/en-us" target="_blank" class="btn btn-outline-success">Buy And
+                        Play</a>
+                    <a href="https://mortalkombatgamessupport.wbgames.com/hc/en-us/articles/360022110813-What-are-the-system-requirements-for-Mortal-Kombat-11-on-PC"
+                        target="_blank" class="btn btn-outline-warning">Requirement</a>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="card">
+                <img src="ima/t840.jpeg" alt="Tekken">
+                <div class="card-body">
+                    <h5 class="card-title">Tekken &copy;</h5>
+                    <a href="https://tekken.com/" target="_blank" class="btn btn-outline-success">Buy And Play</a>
+                    <a href="https://www.chillblast.com/blog/tekken-8-pc-specs-requirements" target="_blank"
+                        class="btn btn-outline-warning">Requirement</a>
+                </div>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="card">
+                <img src="ima/pok40.jpg" alt="Pokemon">
+                <div class="card-body">
+                    <h5 class="card-title">PokiGames &copy;</h5>
+                    <a href="https://poki.com/" target="_blank" class="btn btn-outline-success">Free Play</a>
+                </div>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="card">
+                <img src="ima/mar40.jpg" alt="Super Mario">
+                <div class="card-body">
+                    <h5 class="card-title">CrazyGames &copy;</h5>
+                    <a href="https://www.crazygames.com/" target="_blank" class="btn btn-outline-success">Free Play</a>
+                </div>
+            </div>
+
+            <!-- Card 9 -->
+            <div class="card">
+                <img src="ima/kof40.jpg" alt="King of Fighters">
+                <div class="card-body">
+                    <h5 class="card-title">King Of Fighter &copy;</h5>
+                    <a href="https://www.snk-corp.co.jp/us/games/kof-xv/" target="_blank"
+                        class="btn btn-outline-success">Buy And
+                        Play</a>
+                    <a href="https://gamesystemrequirements.com/game/the-king-of-fighters-15" target="_blank"
+                        class="btn btn-outline-warning">Requirement</a>
+                </div>
+            </div>
+
+            <!-- Card 10 -->
+            <div class="card">
+                <img src="ima/btf40.jpg" alt="Battlefield 1942">
+                <div class="card-body">
+                    <h5 class="card-title">Battlefield 1942 &copy;</h5>
+                    <a href="https://www.ea.com/games/battlefield/battlefield-2042" target="_blank"
+                        class="btn btn-outline-success">Buy And Play</a>
+                    <a href="https://www.ea.com/en/games/battlefield/battlefield-6/system-requirements" target="_blank"
+                        class="btn btn-outline-warning">Requirement</a>
+                </div>
+            </div>
+
+            <!-- Card 11 -->
+            <div class="card">
+                <img src="ima/mc40.jfif" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">PlayHope &copy;</h5>
+                    <a href="https://playhop.com/?" target="_blank" class="btn btn-outline-success">Free
+                        Play</a>
+                </div>
+            </div>
+
+            <!-- Card 12 -->
+            <div class="card">
+                <img src="ima/c40.jpg" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Call Of Duty B.O.P 6 &copy;</h5>
+                    <a href="https://www.callofduty.com/blackops6" class="btn btn-outline-success" target="_blank">Buy
+                        And Play</a>
+                    <a href="https://support.activision.com/black-ops-6/articles/pc-system-requirements-for-black-ops-6"
+                        target="_blank" class="btn btn-outline-warning">Requirement</a>
+                </div>
+            </div>
+        </div>
+        <!------------------- Footer --------------------->
+        <div class="container2">
+            <footer class="py-3 my-4">
+                <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+                    <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Home</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Features</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Pricing</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">FAQs</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">About</a></li>
+                </ul>
+                <p class="text-center text-body-secondary">© 2025 Company, Inc</p>
+            </footer>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+            <script src="scr.js"></script>
+    </main>
+</body>
+
+</html>
